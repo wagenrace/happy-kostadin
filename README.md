@@ -55,4 +55,4 @@ If this not present all files will scanned.
 
 # Credits
 
-- Tom Nijhof
+- Tom Nijhof-Verhees

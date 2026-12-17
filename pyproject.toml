@@ -6,7 +6,7 @@ readme = "README.md"
 keywords = ["crlf", "lf", "line-ending", "checker"]
 license = { text = "Apache-2.0" }
 requires-python = ">=3.9"
-authors = [{ name = "Tom Nijhof", email = "tomsspamadress@gmail.com" }]
+authors = [{ name = "Tom Nijhof-Verhees", email = "nijhof.dns@gmail.com" }]
 classifiers = [
   "Environment :: Console",
   "Intended Audience :: Developers",
