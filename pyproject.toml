@@ -1,12 +1,13 @@
 [project]
 name = "happy_kostadin"
-dynamic = ["version"]
-dependencies = ["setuptools>=62", "tqdm>=4.66.1", "tomli>=1.1.0; python_version < '3.11'"]
+version = "0.1.2"
+dependencies = ["tqdm>=4.66.1", "tomli>=1.1.0; python_version < '3.11'"]
+description = "A tool for checking line endings (CRLF/LF) in files"
 readme = "README.md"
 keywords = ["crlf", "lf", "line-ending", "checker"]
 license = { text = "Apache-2.0" }
 requires-python = ">=3.9"
-authors = [{ name = "Tom Nijhof", email = "tomsspamadress@gmail.com" }]
+authors = [{ name = "Tom Nijhof-Verhees", email = "nijhof.dns@gmail.com" }]
 classifiers = [
   "Environment :: Console",
   "Intended Audience :: Developers",
@@ -20,17 +21,26 @@ classifiers = [
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
   "Development Status :: 4 - Beta",
   "License :: OSI Approved :: Apache Software License",
 ]
 
-[tool.hatch.build.targets.wheel]
-only-include = ["src"]
-sources = ["src"]
+[project.urls]
+homepage = "https://github.com/wagenrace/happy-kostadin"
+documentation = "https://github.com/wagenrace/happy-kostadin#readme"
+source = "https://github.com/wagenrace/happy-kostadin"
+download = "https://pypi.org/project/happy-kostadin/#files"
+tracker = "https://github.com/wagenrace/happy-kostadin/issues"
+release-note = "https://github.com/wagenrace/happy-kostadin/blob/main/HISTORY.md"
+
+[dependency-groups]
+dev = ["pytest"]
 
 [build-system]
-requires = ["hatchling>=1.8.0", "hatch-vcs", "hatch-fancy-pypi-readme"]
-build-backend = "hatchling.build"
+requires = ["uv_build>=0.13.17,<0.14"]
+build-backend = "uv_build"
 
 [tool.happy_kostadin]
 allowed-post-fixes = [
@@ -61,6 +71,3 @@ allowed-packages = ["license_scanner"]
 
 [project.scripts]
 happy_kostadin = "happy_kostadin.cli:main"
-
-[tool.hatch.version]
-path = "src/happy_kostadin/__init__.py"

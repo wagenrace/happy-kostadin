@@ -1,5 +1,9 @@
 # History
 
+## 0.1.2 (2026-12-17)
+- Support Python 3.14 and 3.15
+- Remove setuptools from requirements
+
 ## 0.1.1 (2025-10-15)
 - Bugfix: some metadata license said MIT not Apache-2.0
 
