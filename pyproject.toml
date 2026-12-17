@@ -1,6 +1,6 @@
 [project]
 name = "happy_kostadin"
-dynamic = ["version"]
+version = "0.1.2"
 dependencies = ["setuptools>=62", "tqdm>=4.66.1", "tomli>=1.1.0; python_version < '3.11'"]
 readme = "README.md"
 keywords = ["crlf", "lf", "line-ending", "checker"]
@@ -29,13 +29,9 @@ classifiers = [
 [dependency-groups]
 dev = ["pytest"]
 
-[tool.hatch.build.targets.wheel]
-only-include = ["src"]
-sources = ["src"]
-
 [build-system]
-requires = ["hatchling>=1.8.0", "hatch-vcs", "hatch-fancy-pypi-readme"]
-build-backend = "hatchling.build"
+requires = ["uv_build>=0.13.17,<0.14"]
+build-backend = "uv_build"
 
 [tool.happy_kostadin]
 allowed-post-fixes = [
@@ -66,6 +62,3 @@ allowed-packages = ["license_scanner"]
 
 [project.scripts]
 happy_kostadin = "happy_kostadin.cli:main"
-
-[tool.hatch.version]
-path = "src/happy_kostadin/__init__.py"
