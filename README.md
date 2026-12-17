@@ -5,7 +5,7 @@ If you have files with CRLF line endings it can create problems.
 ## Install
 
 ```bash
-pip install happy-kostadin
+uv tool install happy-kostadin
 ```
 
 ## Use as check

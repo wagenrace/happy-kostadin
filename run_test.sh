@@ -1,2 +1,2 @@
-pip install . -U
-python -m pytest -v tests/
+uv sync --locked
+uv run --locked pytest -v tests/
