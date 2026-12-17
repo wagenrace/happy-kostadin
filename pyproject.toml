@@ -1,7 +1,7 @@
 [project]
 name = "happy_kostadin"
 version = "0.1.2"
-dependencies = ["setuptools>=62", "tqdm>=4.66.1", "tomli>=1.1.0; python_version < '3.11'"]
+dependencies = ["tqdm>=4.66.1", "tomli>=1.1.0; python_version < '3.11'"]
 readme = "README.md"
 keywords = ["crlf", "lf", "line-ending", "checker"]
 license = { text = "Apache-2.0" }
