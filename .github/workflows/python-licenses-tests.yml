@@ -35,4 +35,4 @@ jobs:
 
       - name: test build
         run: |
-          uv build --locked
+          uv build
