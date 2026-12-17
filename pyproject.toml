@@ -2,6 +2,7 @@
 name = "happy_kostadin"
 version = "0.1.2"
 dependencies = ["tqdm>=4.66.1", "tomli>=1.1.0; python_version < '3.11'"]
+description = "A tool for checking line endings (CRLF/LF) in files"
 readme = "README.md"
 keywords = ["crlf", "lf", "line-ending", "checker"]
 license = { text = "Apache-2.0" }
@@ -25,6 +26,14 @@ classifiers = [
   "Development Status :: 4 - Beta",
   "License :: OSI Approved :: Apache Software License",
 ]
+
+[project.urls]
+homepage = "https://github.com/wagenrace/happy-kostadin"
+documentation = "https://github.com/wagenrace/happy-kostadin#readme"
+source = "https://github.com/wagenrace/happy-kostadin"
+download = "https://pypi.org/project/happy-kostadin/#files"
+tracker = "https://github.com/wagenrace/happy-kostadin/issues"
+release-note = "https://github.com/wagenrace/happy-kostadin/blob/main/HISTORY.md"
 
 [dependency-groups]
 dev = ["pytest"]
